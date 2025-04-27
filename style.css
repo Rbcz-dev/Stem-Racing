@@ -59,14 +59,14 @@ header nav ul li:hover::after{
     width: 100%;
 }
 
-.conteiner{
+.conteiner_home{
     height: 100vh;
     position: relative;
     background: linear-gradient(135deg, #000000 0%, #290000 100%);
     overflow: hidden;
 }
 
-.conteiner::before{
+.conteiner_home::before{
     content: '';
     position: absolute;
     width: 500px;
@@ -255,11 +255,11 @@ header nav ul li:hover::after{
 }
 
 .arrows{
-    position: absolute;
+    position: relative;
     width: 90%;
     display: flex;
     justify-content: space-between;
-    top: 50%;
+    top: -50%;
     left: 50%;
     transform: translate(-50%,-50%);
     z-index: 5;
