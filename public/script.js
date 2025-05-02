@@ -200,4 +200,26 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     })
   }
+  const form = document.getElementById("contact-form");
+  const formSuccess = document.getElementById("form-success");
+
+  window.addEventListener("DOMContentLoaded", () => {
+    const params = new URLSearchParams(window.location.search);
+    const success = params.get("success");
+
+    if (success === "true") {
+      form.classList.add("hidden");
+      formSuccess.classList.remove("hidden");
+
+      // Esconde a mensagem após 10 segundos
+      setTimeout(() => {
+        formSuccess.classList.add("hidden");
+        form.classList.remove("hidden");
+      }, 10000);
+
+      // Limpa a URL para evitar exibição futura
+      const cleanUrl = window.location.origin + window.location.pathname + "#contact";
+      history.replaceState(null, null, cleanUrl);
+    }
+  });
 })
