@@ -1,814 +1,327 @@
 <!DOCTYPE html>
-<html lang="pt-br" class="dark-theme">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PBR Racing Team | STEM Racing Guarulhos</title>
+    <meta name="description" content="A primeira equipe de Guarulhos na competição STEM Racing. Inovação, velocidade e aprendizado.">
+    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="img\logo_pbr.png" type="image/x-icon">
-    <title>PBR Racing Team</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
-    <header>
-        <div class="header-backdrop"></div>
-        <div class="header-content">
-            <div class="header-main">
-                <div class="header-left">
-                    <div class="logo-container">
-                        <div class="logo-accent"></div>
-                        <div class="logo-fundo">
-                            <img src="img\logo_pbr_sem-fundo.png"  class="header-logo">
-                        </div>
-                    </div>
-                </div>
-
-                <nav class="header-center">
-                    <ul class="desktop-menu">
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#quem-somos">Quem somos</a></li>
-                        <li><a href="#time">Time</a></li>
-                        <li><a href="#parcerias">Patrocinadores</a></li>
-                        <li><a href="#crowdfunding">Contribua</a></li>
-                        <li><a href="#contato">Contato</a></li>
-                    </ul>
-                </nav>
-
-                <div class="header-right">
-                    <div class="header-social">
-                        <a href="https://www.instagram.com/pbrracing.team/" class="social-icon" aria-label="Instagram">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                            </svg>
-                        </a>
-                        <a href="https://www.linkedin.com/company/pbr-racing-team/" class="social-icon"
-                            aria-label="LinkedIn">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path
-                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                                </path>
-                                <rect x="2" y="9" width="4" height="12"></rect>
-                                <circle cx="4" cy="4" r="2"></circle>
-                            </svg>
-                        </a>
-                    </div>
-
-                    <div class="theme-toggle">
-                        <button id="theme-toggle-btn" aria-label="Alternar tema">
-                            <div class="toggle-track">
-                                <div class="toggle-thumb"></div>
-                                <div class="toggle-icon dark">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                        stroke-linejoin="round">
-                                        <circle cx="12" cy="12" r="5"></circle>
-                                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                                    </svg>
-                                </div>
-                                <div class="toggle-icon light">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                        stroke-linejoin="round">
-                                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                                    </svg>
-                                </div>
-                            </div>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="mobile-menu-toggle">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="img/logo_pbr_sem-fundo.png" alt="PBR Racing Team" class="logo">
             </div>
-
-            <div class="header-progress">
-                <div class="progress-bar"></div>
-            </div>
-        </div>
-
-        <div class="mobile-menu">
-            <div class="mobile-menu-header">
-                <div class="logo">PBR Racing Team</div>
-                <div class="mobile-menu-close">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
-                    </svg>
-                </div>
-            </div>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#quem-somos">Quem somos</a></li>
-                <li><a href="#time">Time</a></li>
-                <li><a href="#parcerias">Patrocinadores</a></li>
-                <li><a href="#crowdfunding">Contribua </a></li>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#equipe">Equipe</a></li>
+                <li><a href="#projeto-social">Projeto Social</a></li>
+                <li><a href="#patrocinio">Patrocínio</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
-            <div class="mobile-menu-footer">
-                <div class="mobile-social">
-                    <a href="https://www.instagram.com/pbrracing.team/" class="social-icon" aria-label="Instagram">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                        </svg>
-                    </a>
-
-                    <a href="https://www.linkedin.com/company/pbr-racing-team/" class="social-icon"
-                        aria-label="LinkedIn">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                            </path>
-                            <rect x="2" y="9" width="4" height="12"></rect>
-                            <circle cx="4" cy="4" r="2"></circle>
-                        </svg>
-                    </a>
-                </div>
-                <div class="mobile-theme-toggle">
-                    <span>Alternar Tema</span>
-                    <button id="mobile-theme-toggle-btn" aria-label="Alternar tema">
-                        <div class="toggle-track">
-                            <div class="toggle-thumb"></div>
-                        </div>
-                    </button>
-                </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
         </div>
-    </header>
+    </nav>
 
-    <main>
-        <section id="home" class="conteiner_home">
-            <div class="list">
-                <div class="item active">
-                    <div class="product-img">
-                        <img src="img/logo_pbr_sem-fundo.png" alt="PBR Racing team">
-                    </div>
-                    <div class="content">
-                        <p class="product-tag">Primeira Equipe de Escola Pública</p>
-                        <p class="product-name">PBR Racing Team</p>
-                        <p class="product-description">A primeira e única equipe de escola pública a disputar a F1 in
-                            Schools! Com paixão, criatividade e muita dedicação, mostramos que talento e inovação não
-                            têm limites. Nossa missão é acelerar sonhos e inspirar novos futuros!</p>
-                        
-                    </div>
-                </div>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Replaced background image with video element -->
+        <div class="hero-video">
+            <video autoplay muted loop playsinline class="hero-video-element">
+                <source src="img/hero-video.mp4" type="video/mp4">
+                <!-- Fallback to image if video doesn't load -->
+                <img src="img/f1-background.jpg" alt="F1 Background" class="hero-bg">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        <!-- Removed logo, title, subtitle and CTA button from hero content -->
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
 
-                <div class="item">
-                    <div class="product-img">
-                        <img src="img/carro_pbr_sem-fundo.png" alt="PBR Racing team-logo">
-                    </div>
-                    <div class="content">
-                        <p class="product-tag">Carro a ser Projetado</p>
-                        <p class="product-name">Model-1</p>
-                        <p class="product-description">Um exemplo visível do que a nossa equipe precisa contruir para
-                            disputar o campeonato, projetando-o com muito esforço e dedicação para chegar ao topo.</p>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="product-img-patro">
-                        <img src="img/Logo Magnorum.png" alt="PBR Racing team-mag">
-                        <img src="img/logo-tele.png" alt="PBR Racing team-tele">
-                    </div>
-                    <div class="content">
-                        <p class="product-tag">Time de Apoio</p>
-                        <p class="product-name">Patrocinadores</p>
-                        <p class="product-description">Acreditando em nosso potencial, eles não apenas viabilizaram
-                            nosso projeto, mas também mostraram que investir em educação, talento e inovação é apostar
-                            em um
-                            futuro mais justo e brilhante. Juntos, aceleramos para transformar desafios em conquistas e
-                            inspirar novas gerações.</p>
-                        <div class="btn">
-                            <a href="#parcerias">Saiba Mais</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="arrows">
-                <button class="arrow-btn" id="prev">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                        class="bi bi-caret-left-fill" viewBox="0 0 16 16">
-                        <path
-                            d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
-                    </svg>
-                </button>
-                <button class="arrow-btn" id="next">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                        class="bi bi-caret-right-fill" viewBox="0 0 16 16">
-                        <path
-                            d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
-                    </svg>
-                </button>
-            </div>
-
-            <div class="indicators">
-                <div class="numbers">01</div>
-                <div class="dots">
-                    <div class="dot active"></div>
-                    <div class="dot"></div>
-                    <div class="dot"></div>
-                </div>
-            </div>
-
-            <div class="scroll-indicator">
-                <a href="#quem-somos">
-                    <div class="mouse">
-                        <div class="wheel"></div>
-                    </div>
-                    <div class="arrow">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                </a>
-            </div>
-        </section>
-
-        <section id="quem-somos" class="section section-f1-background">
-            <div class="section-content quem-somos-content">
-                <div class="quem-somos-header">
-                    <div class="globe-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="globe">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <line x1="2" y1="12" x2="22" y2="12"></line>
-                            <path
-                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
-                            </path>
-                        </svg>
-                    </div>
-                    <h2>Quem Somos</h2>
-                </div>
-
-                <div class="quem-somos-intro">
-                    <p>A <span class="highlight">PBR Racing Team</span> orgulha-se de ser a primeira equipe de
-                        Guarulhos a participar da STEM Racing. A equipe busca não
-                        apenas competir, mas também inspirar jovens talentos. A
-                        participação na STEM Racing representa uma oportunidade única
-                        de aprendizado e inovação.
-                     </p>
-                    <!-- Botão adicionado aqui -->
-                    <div class="quem-somos-cta">
-                        <a href="https://www.canva.com/design/DAGiMEbxdMw/7HeO2Fu7LpFC2OLjQjbgdg/edit" target="_blank" class="btn btn-quem-somos">
-                            Conheça a PBR
-                        </a>
-                    </div>
-                </div>
-
-                <div class="quem-somos-cards">
-                    <div class="quem-somos-card">
-                        <div class="card-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                                <polyline points="14 2 14 8 20 8"></polyline>
-                                <line x1="12" y1="18" x2="12" y2="12"></line>
-                                <line x1="9" y1="15" x2="15" y2="15"></line>
-                            </svg>
-                        </div>
-                        <h3>Nossa Missão</h3>
-                        <ul class="check-list">
-                            <li>Incentivar o protagonismo</li>
-                            <li>Proporcionar uma experiência educacional prática e transformadora, conectando a sala de
-                                aula ao mundo real.</li>
-                            <li>Promover o desenvolvimento profissional</li>
-                        </ul>
-                    </div>
-
-                    <div class="quem-somos-card">
-                        <div class="card-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                                <circle cx="12" cy="12" r="3"></circle>
-                            </svg>
-                        </div>
-                        <h3>Nossa Visão</h3>
-                        <ul class="check-list">
-                            <li>Ser referência em educação prática e integrada</li>
-                            <li>Construir uma ponte sólida entre a escola, a comunidade e o setor profissional.</li>
-                            <li>Formar gerações que veem desafios como oportunidades de crescimento, inovação e
-                                colaboração.</li>
-                            <li>Criar uma comunidade de apoio mútuo</li>
-                        </ul>
-                    </div>
-
-                    <div class="quem-somos-card">
-                        <div class="card-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path
-                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                                </path>
-                            </svg>
-                        </div>
-                        <h3>Nossos Valores</h3>
-                        <ul class="check-list">
-                            <li>Sustentabilidade</li>
-                            <li>Comprometimento</li>
-                            <li>Comunidade</li>
-                            <li>Inovação</li>
-                            <li>Compromisso com o desenvolvimento</li>
-                            <li>Educação Transformadora</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="time" class="section">
-            <div class="section-content">
-                <h2>Nosso Time</h2>
-
-                <div class="organograma">
-                    <div class="org-container">
-                        <div class="org-level">
-                            <div class="org-box org-leader">
-                                <div class="org-photo">
-                                    <!-- <img src="img/team/diretor.jpg" alt="Diretor Geral"> -->
-                                </div>
-                                <div class="org-role">Diretor Geral</div>
-                                <h3>Nome do Líder</h3>
-                                <p>Coordenação geral da equipe</p>
-                            </div>
-                        </div>
-
-                        <div class="org-level">
-                            <div class="org-box">
-                                <div class="org-photo">
-                                    <!-- <img src="img/team/engenharia.jpg" alt="Líder de Engenharia"> -->
-                                </div>
-                                <div class="org-role">Engenharia</div>
-                                <h3>Nome do Membro</h3>
-                                <p>Projeto técnico</p>
-                            </div>
-
-                            <div class="org-box">
-                                <div class="org-photo">
-                                    <!-- <img src="img/team/design.jpg" alt="Líder de Design"> -->
-                                </div>
-                                <div class="org-role">Design</div>
-                                <h3>Nome do Membro</h3>
-                                <p>Estética e aerodinâmica</p>
-                            </div>
-
-                            <div class="org-box">
-                                <div class="org-photo">
-                                    <!-- <img src="img/team/marketing.jpg" alt="Líder de Marketing"> -->
-                                </div>
-                                <div class="org-role">Marketing</div>
-                                <h3>Nome do Membro</h3>
-                                <p>Comunicação e mídia</p>
-                            </div>
-                        </div>
-
-                        <div class="org-level">
-                            <div class="org-box">
-                                <div class="org-photo">
-                                    <!-- <img src="img/team/manufatura.jpg" alt="Líder de Manufatura"> -->
-                                </div>
-                                <div class="org-role">Manufatura</div>
-                                <h3>Nome do Membro</h3>
-                                <p>Produção e montagem</p>
-                            </div>
-
-                            <div class="org-box">
-                                <div class="org-photo">
-                                    <!-- <img src="img/team/financas.jpg" alt="Líder de Finanças"> -->
-                                </div>
-                                <div class="org-role">Finanças</div>
-                                <h3>Nome do Membro</h3>
-                                <p>Gestão de recursos</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="parcerias" class="section section-f1-background">
-            <div class="section-content">
-                <h2>Parcerias</h2>
-
-                <div class="parceria-intro">
-                    <p>Nossos parceiros são fundamentais para o sucesso da PBR Racing Team. Juntos, estamos construindo
-                        um futuro onde a educação pública brasileira mostra todo seu potencial no cenário internacional.
+    <!-- Sobre Section -->
+    <section id="sobre" class="section sobre-section">
+        <div class="container">
+            <div class="section-grid fade-in">
+                <div class="section-content">
+                    <h2 class="section-title">O que é STEM Racing?</h2>
+                    <p class="section-text">
+                        A STEM Racing é uma competição educacional que desafia estudantes a projetar, construir e pilotar carros de corrida elétricos, aplicando conceitos de Ciência, Tecnologia, Engenharia e Matemática.
                     </p>
-                </div>
-
-                <div class="partners-container">
-                    <div class="partner">
-                        <div class="partner-logo">
-                            <img src="img/Logo Magnorum.png" alt="Magnorum">
+                    <p class="section-text">
+                        Nossa equipe representa Guarulhos nesta jornada de inovação, aprendizado e superação. Combinamos paixão por automobilismo com educação de ponta, preparando os engenheiros do futuro.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">1ª</div>
+                            <div class="stat-label">Equipe de Guarulhos</div>
                         </div>
-                        <h3>Future Magnorum</h3>
-                        <p>Magnorum é parceira essencial na nossa jornada, conectando inovação, tecnologia e
-                            oportunidades que impulsionam o crescimento da equipe e da comunidade.
-                        </p>
-                    </div>
-                    <div class="partner">
-                        <div class="partner-logo">
-                            <img src="img/logo-tele.png" alt="Tele">
+                        <div class="stat-card">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Membros Dedicados</div>
                         </div>
-                        <h3>Telepizza</h3>
-                        <p> É mais que um lugar de boa comida — é um parceiro que acredita no potencial dos
-                            jovens.
-                            Patrocinando nossa equipe no F1 in Schools, ele nos ajuda a transformar dedicação em
-                            oportunidade.</p>
-                    </div>
-                </div>
-
-                <div class="seja-parceiro">
-                    <h3>Seja um Parceiro</h3>
-                    <p>Sua empresa pode fazer parte desta jornada incrível! Ao apoiar a PBR Racing Team, você não apenas
-                        investe em educação e inovação, mas também associa sua marca a valores como determinação,
-                        criatividade e excelência.</p>
-
-                    <div class="parceiro-beneficios">
-                        <div class="beneficio">
-                            <div class="beneficio-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                                </svg>
-                            </div>
-                            <p>Visibilidade da marca em competições nacionais e internacionais</p>
-                        </div>
-                        <div class="beneficio">
-                            <div class="beneficio-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                                </svg>
-                            </div>
-                            <p>Associação com projeto educacional de impacto social</p>
-                        </div>
-                        <div class="beneficio">
-                            <div class="beneficio-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                                </svg>
-                            </div>
-                            <p>Oportunidade de participar do desenvolvimento de jovens talentos</p>
-                        </div>
-                    </div>
-
-                    <button class="btn">Entre em Contato</button>
-                </div>
-            </div>
-        </section>
-
-        <section id="crowdfunding" class="section">
-            <div class="section-content">
-                <h2> Contribua com a PBR</h2>
-
-                <div class="crowdfunding-container">
-                    <div class="crowdfunding-info">
-                        <h3>Apoie Nossa Jornada</h3>
-                        <p>Somos uma equipe de escola pública selecionada para disputar o F1 in Schools, uma competição
-                            internacional que une educação, tecnologia e trabalho em equipe.
-
-                            Mais do que correr, queremos mostrar que talento e dedicação não têm barreiras — só precisam
-                            de oportunidade.
-                            Sua doação, de qualquer valor, é um impulso real para que a gente leve esse sonho adiante.
-
-                            Apoie quem acredita no futuro.
-                            Porque quando a gente acelera com esperança, todos avançam juntos.</p>
-
-                        <div class="crowdfunding-benefits">
-                            <div class="benefit-item">
-                                <div class="benefit-icon">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                        stroke-linejoin="round">
-                                        <circle cx="12" cy="12" r="10"></circle>
-                                        <line x1="12" y1="8" x2="12" y2="16"></line>
-                                        <line x1="8" y1="12" x2="16" y2="12"></line>
-                                    </svg>
-                                </div>
-                                <div class="benefit-text">
-                                    <h4>Oportunidade</h4>
-                                    <p>Sua ajuda abre caminhos e transforma sonhos em realidade.</p>
-                                </div>
-                            </div>
-
-                            <div class="benefit-item">
-                                <div class="benefit-icon">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
-                                        class="bi bi-arrow-up-circle" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd"
-                                            d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-7.5 3.5a.5.5 0 0 1-1 0V5.707L5.354 7.854a.5.5 0 1 1-.708-.708l3-3a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 5.707z" />
-                                    </svg>
-                                </div>
-                                <div class="benefit-text">
-                                    <h4>Impacto Social</h4>
-                                    <p>Sua contribuição ajuda a mostrar que a educação pública brasileira pode competir
-                                        em nível mundial.</p>
-                                </div>
-                            </div>
-
-                            <div class="benefit-item">
-                                <div class="benefit-icon">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                        stroke-linejoin="round">
-                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                                        <circle cx="9" cy="7" r="4"></circle>
-                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                                    </svg>
-                                </div>
-                                <div class="benefit-text">
-                                    <h4>Comunidade</h4>
-                                    <p>Você se torna parte da nossa comunidade de apoiadores e recebe atualizações
-                                        exclusivas sobre nosso progresso.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="crowdfunding-cta">
-                            <p>Nossa campanha está ativa na plataforma , onde você pode conhecer mais detalhes e fazer
-                                sua contribuição:</p>
-                            <a href="" target="_blank" class="btn">Apoiar no </a>
-                        </div>
-                    </div>
-
-                    <div class="crowdfunding-progress">
-                        <h3>Nossa Meta</h3>
-                        <div class="progress-wrapper">
-                            <div class="progress-bar-container">
-                                <div class="progress-fill" style="width: 65%;"></div>
-                            </div>
-                            <div class="progress-stats">
-                                <p><span class="progress-percentage">0%</span> da meta alcançada</p>
-                                <p><span class="progress-amount">R$0</span> de <span class="progress-goal">R$
-                                        26.197,08</span></p>
-                            </div>
-                        </div>
-                        <div class="progress-supporters">
-                            <p><span class="supporters-count">127</span> apoiadores</p>
-                            <p><span class="days-left">15</span> dias restantes</p>
+                        <div class="stat-card">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Paixão e Inovação</div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <section id="contato" class="section section-f1-background">
-            <div class="section-content">
-                <h2>Contato</h2>
-                <div class="contact-container">
-                    <div class="contact-form">
-                        <form id="contact-form" class="contact-form" action="https://formsubmit.co/seuemail@exemplo.com"
-                            method="POST">
-                            <!-- Campos ocultos do FormSubmit -->
-                            <input type="hidden" name="_template" value="table">
-                            <input type="hidden" name="_subject" value="Nova mensagem do site Magnorum!">
-
-                            <div class="form-group">
-                                <label for="name">Nome</label>
-                                <input type="text" id="name" name="name" placeholder="Seu nome" required>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="email">Email</label>
-                                <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com"
-                                    required>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="message">Mensagem</label>
-                                <textarea id="message" name="message" placeholder="Sua mensagem" rows="5"
-                                    required></textarea>
-                            </div>
-
-                            <button type="submit" class="btn" id="submit-btn">Enviar Mensagem</button>
-                            <p id="status" style="margin-top: 1rem;"></p>
-                        </form>
-                    </div>
-                    <div class="contact-info">
-                        <div class="info-item">
-                            <h3>Email</h3>
-                            <p>contato@pbrracing.com</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-wave"></div>
-        <div class="footer-top">
-            <div class="footer-top-content">
-                <div class="footer-cta">
-                    <h3>Faça Parte da Nossa História</h3>
-                    <p>Junte-se à PBR Racing Team e ajude a construir um futuro onde a educação pública brasileira
-                        brilha no cenário internacional da F1 in Schools.</p>
-                    <a href="#crowdfunding" class="btn">Apoie Nosso Projeto</a>
+                <div class="section-image">
+                    <img src="img/carro_pbr_sem-fundo.png" alt="Carro PBR Racing" class="car-image">
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="footer-main">
-            <div class="footer-content">
-                <div class="footer-column">
-                    <div class="footer-logo">
-                        <div class="logo">PBR Racing Team</div>
+    <!-- Equipe Section -->
+    <section id="equipe" class="section equipe-section">
+        <div class="container">
+            <h2 class="section-title text-center fade-in">Nossa Equipe</h2>
+            <p class="section-subtitle text-center fade-in">Os talentos que fazem a PBR Racing acelerar</p>
+            
+            <div class="team-grid fade-in">
+                <div class="team-card glow-effect">
+                    <div class="team-role">Gestão</div>
+                    <h3 class="team-name">Pedro Henrique</h3>
+                    <p class="team-position">Gestor de Projeto</p>
+                </div>
+                <div class="team-card glow-effect">
+                    <div class="team-role">Engenharia</div>
+                    <h3 class="team-name">Bernardo Lopes</h3>
+                    <p class="team-position">Engenheiro Chefe</p>
+                </div>
+                <div class="team-card glow-effect">
+                    <div class="team-role">Design</div>
+                    <h3 class="team-name">Rafael Silva</h3>
+                    <p class="team-position">Designer Técnico</p>
+                </div>
+                <div class="team-card glow-effect">
+                    <div class="team-role">Pilotagem</div>
+                    <h3 class="team-name">Lucas Martins</h3>
+                    <p class="team-position">Piloto Principal</p>
+                </div>
+                <div class="team-card glow-effect">
+                    <div class="team-role">Marketing</div>
+                    <h3 class="team-name">Ana Costa</h3>
+                    <p class="team-position">Marketing & Mídia</p>
+                </div>
+                <div class="team-card glow-effect">
+                    <div class="team-role">Tecnologia</div>
+                    <h3 class="team-name">Gabriel Santos</h3>
+                    <p class="team-position">Desenvolvedor</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projeto Social Section -->
+    <section id="projeto-social" class="section projeto-social-section">
+        <div class="container">
+            <div class="projeto-content fade-in">
+                <h2 class="section-title text-center">Do Asfalto para a Sala de Aula</h2>
+                <p class="section-subtitle text-center">Transformando vidas através da educação STEM</p>
+                
+                <div class="projeto-grid">
+                    <div class="projeto-card">
+                        <div class="projeto-icon">🌱</div>
+                        <h3>Sustentabilidade</h3>
+                        <p>Promovemos práticas sustentáveis e conscientização ambiental através da tecnologia elétrica.</p>
                     </div>
-                    <p class="footer-about">A primeira e única equipe de escola pública a disputar a F1 in Schools. Com
-                        paixão, criatividade e muita dedicação, mostramos que talento e inovação não têm limites. Nossa
-                        missão é acelerar sonhos e inspirar novos futuros através da engenharia, tecnologia e trabalho
-                        em equipe.</p>
-                    <div class="footer-social">
-                        <a href="https://www.instagram.com/pbrracing.team/" aria-label="Instagram">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                            </svg>
-                        </a>
-                        <a href="https://www.linkedin.com/company/pbr-racing-team/" aria-label="LinkedIn">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path
-                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                                </path>
-                                <rect x="2" y="9" width="4" height="12"></rect>
-                                <circle cx="4" cy="4" r="2"></circle>
-                            </svg>
-                        </a>
+                    <div class="projeto-card">
+                        <div class="projeto-icon">📚</div>
+                        <h3>Educação</h3>
+                        <p>Levamos conhecimento STEM para escolas públicas, inspirando a próxima geração de engenheiros.</p>
+                    </div>
+                    <div class="projeto-card">
+                        <div class="projeto-icon">🤝</div>
+                        <h3>Comunidade</h3>
+                        <p>Fortalecemos laços com a comunidade de Guarulhos, criando oportunidades para jovens talentos.</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
 
-                <div class="footer-column">
-                    <h3 class="footer-heading">Links Rápidos</h3>
-                    <ul class="footer-links">
-                        <li>
-                            <a href="#home">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                                </svg>
-                                Home
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#quem-somos">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <circle cx="12" cy="12" r="10"></circle>
-                                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
-                                    <path d="M12 17h.01"></path>
-                                </svg>
-                                Quem Somos
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#time">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                                    <circle cx="9" cy="7" r="4"></circle>
-                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                                </svg>
-                                Time
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#parcerias">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path
-                                        d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z">
-                                    </path>
-                                </svg>
-                                Parcerias
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#crowdfunding">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <circle cx="12" cy="12" r="10"></circle>
-                                    <line x1="12" y1="8" x2="12" y2="16"></line>
-                                    <line x1="8" y1="12" x2="16" y2="12"></line>
-                                </svg>
-                                Apoio
-                            </a>
-                        </li>
+    <!-- Patrocínio Section -->
+    <section id="patrocinio" class="section patrocinio-section">
+        <div class="container">
+            <h2 class="section-title text-center fade-in">Marketing Esportivo e Patrocínios</h2>
+            <p class="section-subtitle text-center fade-in">Invista no futuro da tecnologia e do automobilismo</p>
+            
+            <div class="patrocinio-grid fade-in">
+                <div class="patrocinio-card premium glow-effect">
+                    <div class="cota-badge">COTA 1</div>
+                    <h3 class="cota-title">Patrocínio Master</h3>
+                    <div class="cota-price">R$ 10.000</div>
+                    <ul class="cota-benefits">
+                        <li>✓ Logo principal no carro</li>
+                        <li>✓ Logo em todos os uniformes</li>
+                        <li>✓ Destaque em todas as mídias</li>
+                        <li>✓ Naming rights da equipe</li>
+                        <li>✓ Presença em eventos</li>
                     </ul>
+                    <a href="#contato" class="cota-button">Quero patrocinar 🚀</a>
                 </div>
 
-                <div class="footer-column">
-                    <h3 class="footer-heading">Contato</h3>
-                    <div class="footer-contact-item">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                            </path>
-                            <polyline points="22,6 12,13 2,6"></polyline>
-                        </svg>
-                        <span>contato@pbrracing.com</span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                            </path>
-                        </svg>
-                        <span>(11) 9xxxx-xxxx</span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                            <circle cx="12" cy="10" r="3"></circle>
-                        </svg>
-                        <span>São Paulo, SP - Brasil</span>
-                    </div>
+                <div class="patrocinio-card glow-effect">
+                    <div class="cota-badge">COTA 2-3</div>
+                    <h3 class="cota-title">Patrocínio Ouro</h3>
+                    <div class="cota-price">R$ 5.000</div>
+                    <ul class="cota-benefits">
+                        <li>✓ Logo grande no carro</li>
+                        <li>✓ Logo nos uniformes</li>
+                        <li>✓ Destaque nas redes sociais</li>
+                        <li>✓ Material promocional</li>
+                    </ul>
+                    <a href="#contato" class="cota-button">Quero patrocinar 🚀</a>
                 </div>
-                <div class="footer-column">
-                    <h3 class="footer-heading">Desenvolvido Pela </h3>
-                    <div class="footer-developer">
-                        <p>Magnorum — Onde ideias viram futuro. Conectamos mentes brilhantes a grandes oportunidades com
-                            tecnologia, propósito e inovação.</p>
-                        <a href="https://magnorum.vercel.app" target="_blank"
-                            class="developer-link">magnorum.vercel.app</a>
-                    </div>
+
+                <div class="patrocinio-card glow-effect">
+                    <div class="cota-badge">COTA 4-6</div>
+                    <h3 class="cota-title">Patrocínio Prata</h3>
+                    <div class="cota-price">R$ 2.500</div>
+                    <ul class="cota-benefits">
+                        <li>✓ Logo médio no carro</li>
+                        <li>✓ Logo nos uniformes</li>
+                        <li>✓ Menção nas redes sociais</li>
+                    </ul>
+                    <a href="#contato" class="cota-button">Quero patrocinar 🚀</a>
+                </div>
+
+                <div class="patrocinio-card glow-effect">
+                    <div class="cota-badge">COTA 7-10</div>
+                    <h3 class="cota-title">Patrocínio Bronze</h3>
+                    <div class="cota-price">R$ 1.000</div>
+                    <ul class="cota-benefits">
+                        <li>✓ Logo pequeno no carro</li>
+                        <li>✓ Menção nas redes sociais</li>
+                        <li>✓ Certificado de apoio</li>
+                    </ul>
+                    <a href="#contato" class="cota-button">Quero patrocinar 🚀</a>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="footer-bottom">
-            <div class="footer-bottom-content">
-                <div class="footer-copyright">
-                    <p>&copy; 2024 PBR Racing Team. Todos os direitos reservados. Desenvolvido pela empresa parceira
-                        Magnorum</p>
+    <!-- Estadual Section -->
+    <section class="section estadual-section">
+        <div class="container">
+            <div class="estadual-content fade-in">
+                <h2 class="section-title text-center">Rumo ao Estadual — Bauru 2025</h2>
+                <p class="estadual-text">
+                    Nossa equipe está preparada para acelerar rumo ao Estadual da STEM Racing, em Bauru! 
+                    Esta é uma oportunidade única de representar Guarulhos no maior palco da competição.
+                </p>
+                <div class="estadual-info">
+                    <div class="estadual-cost">
+                        <span class="cost-label">Custo Total:</span>
+                        <span class="cost-value">R$ 26.197,08</span>
+                    </div>
+                    <p class="estadual-call">Sua colaboração é fundamental para realizarmos esse sonho!</p>
                 </div>
-                <div class="footer-legal">
-                    <a href="#">Política de Privacidade</a>
-                    <a href="#">Termos de Uso</a>
-                    <a href="#">Cookies</a>
+                <a href="#contato" class="cta-button large">Apoiar a equipe 🏁</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aplicações da Marca Section -->
+    <section class="section marca-section">
+        <div class="container">
+            <h2 class="section-title text-center fade-in">Aplicações da Marca</h2>
+            <p class="section-subtitle text-center fade-in">Veja como sua marca aparecerá</p>
+            
+            <div class="marca-grid fade-in">
+                <div class="marca-item">
+                    <img src="img/aplicacao-carro.png" alt="Aplicação de logos no carro de corrida">
+                    <p class="marca-caption">Posicionamento de logos no carro de corrida</p>
+                </div>
+                <div class="marca-item">
+                    <img src="img/aplicacao-uniformes.png" alt="Aplicação de logos nos uniformes">
+                    <p class="marca-caption">Cotas de patrocínio nos uniformes da equipe</p>
                 </div>
             </div>
         </div>
+    </section>
 
-        <a href="#" id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="18 15 12 9 6 15"></polyline>
-            </svg>
-        </a>
+    <!-- Parceiros Section -->
+    <section class="section parceiros-section">
+        <div class="container">
+            <h2 class="section-title text-center fade-in">Nossos Parceiros</h2>
+            <div class="parceiros-grid fade-in">
+                <div class="parceiro-logo">
+                    <img src="img/Logo Magnorum.png" alt="Future Magnorum">
+                </div>
+                <div class="parceiro-logo">
+                    <img src="img/logo-tele.png" alt="Parceiro">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="section contato-section">
+        <div class="container">
+            <h2 class="section-title text-center fade-in">Entre em Contato</h2>
+            <p class="section-subtitle text-center fade-in">Junte-se a nós nessa jornada rumo ao futuro do automobilismo!</p>
+            
+            <div class="contato-grid fade-in">
+                <div class="contato-info">
+                    <div class="contato-item">
+                        <div class="contato-icon">📱</div>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <a href="https://wa.me/5511930121550">(11) 9 3012-1550</a>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <div class="contato-icon">📧</div>
+                        <div>
+                            <h3>E-mail</h3>
+                            <a href="mailto:pbrracing.team@gmail.com">pbrracing.team@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <div class="contato-icon">📸</div>
+                        <div>
+                            <h3>Instagram</h3>
+                            <a href="https://instagram.com/pbrracing.team" target="_blank">@pbrracing.team</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contato-form" id="contactForm">
+                    <input type="text" placeholder="Seu nome" required>
+                    <input type="email" placeholder="Seu e-mail" required>
+                    <input type="tel" placeholder="Seu telefone">
+                    <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Enviar mensagem 🚀</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <img src="img/logo_pbr_sem-fundo.png" alt="PBR Racing Team" class="footer-logo">
+                <p class="footer-text">Projeto educacional apoiado pela Future Magnorum</p>
+                <p class="footer-copyright">© 2025 PBR Racing Team. Todos os direitos reservados.</p>
+            </div>
+        </div>
     </footer>
+
     <script src="script.js"></script>
 </body>
-
 </html>
